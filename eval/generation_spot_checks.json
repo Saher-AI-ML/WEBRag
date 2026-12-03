@@ -1,0 +1,77 @@
+{
+  "description": "Two manually inspected answer-generation spot checks; not a full generation benchmark.",
+  "fastapi_installation": {
+    "id": "fastapi-install-standard",
+    "question": "What command is used to install FastAPI with its standard optional dependencies?",
+    "reference": "Use pip install \"fastapi[standard]\".",
+    "gold_urls": [
+      "https://fastapi.tiangolo.com/tutorial/"
+    ],
+    "retrieved_urls": [
+      "https://fastapi.tiangolo.com/tutorial/",
+      "https://fastapi.tiangolo.com/",
+      "https://fastapi.tiangolo.com/release-notes/"
+    ],
+    "retrieval_metrics": {
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_5": 1.0
+    },
+    "answer": "The command to install FastAPI with its standard optional dependencies is:\n\n```bash\nuv add \"fastapi[standard]\"\n```\n\nor, using pip:\n\n```bash\npip install \"fastapi[standard]\"\n```\n\n[1][2]",
+    "citations": [
+      {
+        "number": 1,
+        "url": "https://fastapi.tiangolo.com/tutorial/",
+        "title": "Tutorial - User Guide"
+      },
+      {
+        "number": 2,
+        "url": "https://fastapi.tiangolo.com/",
+        "title": "FastAPI"
+      }
+    ],
+    "manual_review": {
+      "answer_correct": true,
+      "pip_command_supported_by_citation_1": true,
+      "citation_2_supports_the_uv_alternative": true,
+      "citation_minimality": "Citation 2 is redundant because citation 1's retrieved sections support both commands.",
+      "url_label_citation_precision": 0.5,
+      "url_label_citation_recall": 1.0
+    },
+    "usage": {
+      "prompt_tokens": 1355,
+      "completion_tokens": 101,
+      "latency_seconds": 1.371825,
+      "cached": false
+    }
+  },
+  "unanswerable_iphone_python": {
+    "question": "What are the steps for installing Python on an iPhone?",
+    "reference": "I couldn't find that on this site.",
+    "site_id": "python_docs",
+    "retrieved_urls": [
+      "https://docs.python.org/3/tutorial/whatnow.html",
+      "https://docs.python.org/3/index.html",
+      "https://docs.python.org/3/installing/index.html"
+    ],
+    "answer": "I couldn't find that on this site.",
+    "citations": [],
+    "manual_review": {
+      "answer_correct": true,
+      "refused_despite_nonempty_but_insufficient_context": true,
+      "citation_correct": true
+    },
+    "usage": {
+      "prompt_tokens": 1474,
+      "completion_tokens": 25,
+      "latency_seconds": 1.409941,
+      "cached": false
+    }
+  },
+  "quota_usage_in_this_task": {
+    "uncached_answer_requests": 3,
+    "prompt_tokens_total": 4166,
+    "completion_tokens_total": 216
+  }
+}

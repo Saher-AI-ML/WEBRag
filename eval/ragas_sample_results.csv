@@ -1,0 +1,5 @@
+run_date,answer_model,judge_model,configuration,sample_count,question_ids,metric,score,scored_samples,total_samples,status
+2026-12-03,openai/gpt-oss-20b,openai/gpt-oss-120b,heading_hybrid_rerank_top5,5,"blog-001|blog-002|blog-003|blog-004|blog-005",faithfulness,0.9333333333333333,5,5,complete
+2026-12-03,openai/gpt-oss-20b,openai/gpt-oss-120b,heading_hybrid_rerank_top5,5,"blog-001|blog-002|blog-003|blog-004|blog-005",answer_relevancy,0.9436466230531251,5,5,complete
+2026-12-03,openai/gpt-oss-20b,openai/gpt-oss-120b,heading_hybrid_rerank_top5,5,"blog-001|blog-002|blog-003|blog-004|blog-005",context_precision,0.9999999999,5,5,complete_after_targeted_retry
+2026-12-03,openai/gpt-oss-20b,openai/gpt-oss-120b,heading_hybrid_rerank_top5,5,"blog-001|blog-002|blog-003|blog-004|blog-005",context_recall,1.0,5,5,complete

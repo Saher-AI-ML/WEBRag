@@ -1,0 +1,9 @@
+name: fixed_hybrid_top5
+dataset: eval/benchmark.jsonl
+results_dir: eval/results
+strategy: fixed
+retrieval: hybrid
+top_k: 5
+rerank: false
+rewrite_query: false
+generation: false

@@ -1,0 +1,12 @@
+phase,config,questions,chunking,retrieval,reranker,query_rewrite,hit_at_5,recall_at_5,mrr,ndcg_at_5,context_source_precision_at_5,retrieval_latency_seconds
+before,retrieval_v1_fixed_dense,54,fixed,dense,none,false,0.9778,0.9778,0.9037,0.9227,0.4633,0.0955
+after,retrieval_v2_fixed_dense,54,fixed,dense,none,false,0.9778,0.9778,0.9037,0.9227,0.4633,0.1055
+before,retrieval_v1_heading_dense,54,heading,dense,none,false,0.9556,0.9556,0.8822,0.9004,0.4578,0.0943
+after,retrieval_v2_heading_dense,54,heading,dense,none,false,0.9556,0.9556,0.8822,0.9004,0.4578,0.0934
+before,retrieval_v1_fixed_hybrid,54,fixed,hybrid,none,false,1.0000,1.0000,0.9407,0.9561,0.4756,0.2224
+after,retrieval_v2_fixed_hybrid,54,fixed,hybrid,none,false,1.0000,1.0000,0.9611,0.9709,0.4978,0.3163
+final,final_fixed_dense,55,fixed,dense,none,false,0.9783,0.9783,0.8949,0.9164,0.4605,0.1053
+final,final_heading_dense,55,heading,dense,none,false,0.9565,0.9565,0.8703,0.8917,0.4551,0.0933
+final,final_fixed_hybrid,55,fixed,hybrid,none,false,1.0000,1.0000,0.9475,0.9607,0.4942,0.3153
+final,final_heading_hybrid,55,heading,hybrid,none,false,1.0000,1.0000,0.9348,0.9513,0.5018,0.2821
+final,final_heading_hybrid_rerank,55,heading,hybrid,cross-encoder,false,1.0000,1.0000,0.9464,0.9598,0.5098,1.6717

@@ -1,0 +1,9 @@
+name: heading_dense_top5
+dataset: eval/benchmark.jsonl
+results_dir: eval/results
+strategy: heading
+retrieval: dense
+top_k: 5
+rerank: false
+rewrite_query: false
+generation: false

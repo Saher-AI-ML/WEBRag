@@ -1,0 +1,11 @@
+name: baseline_fixed_dense_top5
+dataset: eval/benchmark.jsonl
+results_dir: eval/results
+strategy: fixed
+retrieval: dense
+top_k: 5
+rerank: false
+rewrite_query: false
+generation: false
+judge_model_env: JUDGE_MODEL
+answer_model_env: ANSWER_MODEL

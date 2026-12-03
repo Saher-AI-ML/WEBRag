@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-03",
+  "configuration": "heading_hybrid_rerank_top5",
+  "benchmark_questions": 55,
+  "answer_model": "openai/gpt-oss-20b",
+  "judge_model": "openai/gpt-oss-120b",
+  "retrieval_metrics": {
+    "hit_at_5": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 0.9463768115942028,
+    "ndcg_at_5": 0.9597546155299447,
+    "context_source_precision_at_5": 0.5097826086956522,
+    "mean_latency_seconds": 1.1984592145454371
+  },
+  "generation_metrics": {
+    "mean_answer_latency_seconds": 7.789286222222186,
+    "prompt_tokens_total": 78038,
+    "completion_tokens_total": 4195,
+    "citation_reference_validity": 0.8363636363636363,
+    "citation_source_precision_url_level": 0.9606060606060607,
+    "citation_source_recall_url_level": 0.9782608695652174
+  },
+  "ragas": {
+    "status": "completed",
+    "ragas_version": "0.4.4",
+    "sample_count": 5,
+    "sample_question_ids": ["blog-001", "blog-002", "blog-003", "blog-004", "blog-005"],
+    "sample_scope": "First five benchmark rows; all are from the blog site.",
+    "scores": {
+      "faithfulness": {"mean": 0.9333333333333333, "scored_samples": 5, "total_samples": 5},
+      "answer_relevancy": {"mean": 0.9436466230531251, "scored_samples": 5, "total_samples": 5},
+      "context_precision": {"mean": 0.9999999999, "scored_samples": 5, "total_samples": 5},
+      "context_recall": {"mean": 1.0, "scored_samples": 5, "total_samples": 5}
+    },
+    "rate_limit_handling": "The evaluation runner retries provider rate limits, truncated outputs, and request timeouts with bounded waits."
+  },
+  "notes": [
+    "Citation URL metrics compare cited source URLs to benchmark gold URLs; they do not measure claim-level entailment.",
+    "Retrieval results are from the configured local Qdrant index and local CPU reranker.",
+    "RAGAS values are a five-question sample, not full-benchmark scores.",
+    "The five RAGAS questions are a blog-only sample, not full-benchmark scores."
+  ]
+}
