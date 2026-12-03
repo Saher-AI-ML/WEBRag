@@ -85,6 +85,81 @@ cd web
 npm run dev
 ```
 
+## Getting Started
+
+WEBRag supports two ways to run the application: Docker (recommended) or manual setup.
+
+### Option 1: Run with Docker (Recommended)
+
+**Requirements:**
+- Docker Desktop
+- Groq API key
+
+**1. Clone the repository**
+
+```bash
+git clone <your-repository-url>
+cd WEBRag
+```
+
+**2. Configure environment variables**
+
+Create a `.env` file in the project root:
+
+```env
+LLM_API_KEY=your_groq_api_key
+```
+
+**3. Build and start the application**
+
+From the repository root, run:
+
+```bash
+docker compose up --build
+```
+
+**4. Access the application**
+
+Open the frontend using the URL configured in your Docker Compose file.
+
+**To stop the application:**
+
+```bash
+docker compose down
+```
+
+### Option 2: Run Locally
+
+**Requirements:**
+- Python 3.12+
+- Node.js and npm
+- Groq API key
+- Python dependencies installed in a virtual environment
+- Frontend dependencies installed
+
+Create a `.env` file in the project root:
+
+```env
+LLM_API_KEY=your_groq_api_key
+```
+
+**1. Start the API**
+
+Open a PowerShell window from the repository root:
+
+```powershell
+.\venv\Scripts\python.exe -m uvicorn src.api:app --reload
+```
+
+**2. Start the frontend**
+
+Open a second PowerShell window from the repository root:
+
+```powershell
+cd web
+npm run dev
+```
+
 ## Evaluation
 
 ```bash
