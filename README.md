@@ -62,22 +62,24 @@ RAGAS was run on five benchmark questions (`blog-001` to `blog-005`) using the h
 
 **Citations (55-question run):** URL-level source precision 0.961, recall 0.978.
 
-## Getting Started
+## 1. Run and try the site
 
-**Requirements:** Python 3.12+ and a Groq API key.
+**Requirements:** Python 3.12+, Node.js, and a Groq API key. Make sure the Python dependencies are installed in `venv`, the frontend dependencies are installed, and your `.env` file contains `LLM_API_KEY`.
 
-```bash
-git clone https://github.com/Saher-AI-ML/Website-RAG.git
-cd Website-RAG
-cp .env.example .env          # then add LLM_API_KEY=your_groq_api_key
-pip install -r requirements.txt
-uvicorn src.api:app --reload  # API docs at http://localhost:8000/docs
+Open **two PowerShell windows**.
+
+**Window 1 — start the API:**
+
+```powershell
+cd C:\Users\dell\Desktop\WEBRag
+.\venv\Scripts\python.exe -m uvicorn src.api:app --reload
 ```
 
-Or run everything with Docker:
+**Window 2 — start the website:**
 
-```bash
-docker compose up --build     # API: localhost:8000
+```powershell
+cd C:\Users\dell\Desktop\WEBRag\web
+npm run dev
 ```
 
 ## Evaluation
