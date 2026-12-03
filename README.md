@@ -2,8 +2,10 @@
 
 Chat with any public website. Enter a URL, and the app crawls the site, indexes its content, and answers your questions with grounded responses and source citations.
 
-<!-- Replace with your screenshot path, e.g. docs/screenshot.png -->
-![WEBRag demo](docs/screenshot.png)
+<img width="1252" height="865" alt="WebRag ss" src="https://github.com/user-attachments/assets/45bce546-c263-4fa6-8e74-240bcf1ff6f6" />
+<img width="1426" height="809" alt="WebRag ss2" src="https://github.com/user-attachments/assets/c6a611ed-463c-4d95-a2d8-5ce8d995f23f" />
+
+
 
 ## Tech Stack
 
