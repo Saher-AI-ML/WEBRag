@@ -68,19 +68,20 @@ RAGAS was run on five benchmark questions (`blog-001` to `blog-005`) using the h
 
 **Requirements:** Python 3.12+, Node.js, and a Groq API key. Make sure the Python dependencies are installed in `venv`, the frontend dependencies are installed, and your `.env` file contains `LLM_API_KEY`.
 
-Open **two PowerShell windows**.
+### Running the Project Locally
 
-**Window 1 — start the API:**
+Open **two PowerShell windows** from the project directory (repository root).
+
+**Window 1 — Start the API:**
 
 ```powershell
-cd C:\Users\dell\Desktop\WEBRag
 .\venv\Scripts\python.exe -m uvicorn src.api:app --reload
 ```
 
-**Window 2 — start the website:**
+**Window 2 — Start the Website:**
 
 ```powershell
-cd C:\Users\dell\Desktop\WEBRag\web
+cd web
 npm run dev
 ```
 
